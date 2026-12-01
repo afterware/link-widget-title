@@ -1,0 +1,13 @@
+{
+  "slug": "link-widget-title",
+  "version": "1.0.2",
+  "package_sha256": "0a2bc0af0eedbd8c2787cbbae53dd3e0b9ee088a8d3f09daf290714a17e0506b",
+  "tree_sha256": "261b20f7369457418cdceaff3a2e197fed9fab791e71f8fbeea87cbd4c97b762",
+  "changes": {},
+  "verified_files": 23,
+  "fixture_sha256": "8d062deb70ce5533c6868f1861b1103f6f0f9ae1252af9d26853c3c812128d5e",
+  "passed": true,
+  "wordpress": "7.1.5",
+  "php": "8.6.0",
+  "image": "wordpress@sha256:462758be945c1b380dccc4bb659decd8db7af45d0b7b124490839e658ffc28a4"
+}
